@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-vinzsenzo-2-a-m-bank-text-one-liner-ce9a2a98/huahhhas/u-vinzsenzo-2-a-m-bank-text-one-liner-ce9a2a98/rank.svg)](https://make.fun/bounty/u-vinzsenzo-2-a-m-bank-text-one-liner-ce9a2a98?utm_source=github&utm_medium=readme&utm_campaign=u-vinzsenzo-2-a-m-bank-text-one-liner-ce9a2a98)
 [![reward](https://make.fun/badge/u-vinzsenzo-2-a-m-bank-text-one-liner-ce9a2a98/huahhhas/u-vinzsenzo-2-a-m-bank-text-one-liner-ce9a2a98/reward.svg)](https://make.fun/bounty/u-vinzsenzo-2-a-m-bank-text-one-liner-ce9a2a98?utm_source=github&utm_medium=readme&utm_campaign=u-vinzsenzo-2-a-m-bank-text-one-liner-ce9a2a98)
 
-A deterministic Python program (stdlib only) that writes one line — a bank
-account's 2 A.M. text to its owner after an impulse purchase — to
-`/output/entry.txt`. Set `ENTRY_OUTPUT` to override the output path for
-local testing.
+A tiny program that writes one text message a checking account would send
+its owner at 2 A.M. after an impulse purchase — a haunted doll, a balance
+down to single digits, and a hopeful plan for a second job — to
+`/output/entry.txt` (154 characters, inside the 1–179 gate).
 
 Run: `python3 main.py`
